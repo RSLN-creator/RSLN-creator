@@ -2,31 +2,45 @@
 
 *Personal tools · Learning workflows · Thoughtful interfaces*
 
-## 正在维护 · Selected work
+<table>
+<tr>
+<td valign="top" width="50%">
 
-### [Eagle Media Collector](https://github.com/RSLN-creator/Eagle-media-collector)
+<h3>正在维护 · Selected work</h3>
+<p>
+<a href="https://github.com/RSLN-creator/Eagle-media-collector"><strong>Eagle Media Collector</strong></a><br>
+<code>3.7.4</code> · 持续维护<br>
+X 媒体 → Eagle<br>
+<a href="https://github.com/RSLN-creator/Eagle-media-collector/blob/main/docs/CHANGELOG.md">版本记录</a> · <a href="https://github.com/RSLN-creator/Eagle-media-collector/blob/main/docs/open-issues.md">已知限制</a>
+</p>
+<p>
+<a href="https://github.com/RSLN-creator/video-margin"><strong>Video Margin</strong></a><br>
+<code>0.5.0</code> · 公开预览<br>
+视频 → Obsidian 笔记<br>
+<a href="https://github.com/RSLN-creator/video-margin/releases">预览版本</a> · <a href="https://github.com/RSLN-creator/video-margin/issues/233">验收进度</a>
+</p>
 
-**持续维护** · Userscript / Eagle
+</td>
+<td valign="top" width="50%">
 
-把 X / Twitter 的图片、视频与拼图直接整理到 Eagle。维护个人 fork，重视真实使用中的反馈与流程。
+<h3>冻结维护 · Maintenance only</h3>
+<p>
+<a href="https://github.com/RSLN-creator/Study-Mate/blob/main/PROJECT_STATUS.md"><strong>Study-Mate（个人 fork）</strong></a><br>
+AI 学习搭档 · 不长期维护
+</p>
+<p>
+<a href="https://github.com/RSLN-creator/dsh-focus-island/blob/main/PROJECT_STATUS.md"><strong>dsh-focus-island</strong></a><br>
+DSH 计时与状态
+</p>
+<p>
+<a href="https://github.com/RSLN-creator/dsh-web-bridge/blob/main/PROJECT_STATUS.md"><strong>dsh-web-bridge</strong></a><br>
+DSH 网页桥接实验
+</p>
+<p>暂停新功能，仅必要修复。</p>
 
-[版本记录](https://github.com/RSLN-creator/Eagle-media-collector/blob/main/docs/CHANGELOG.md) · [已知限制](https://github.com/RSLN-creator/Eagle-media-collector/blob/main/docs/open-issues.md)
-
-### [Video Margin](https://github.com/RSLN-creator/video-margin)
-
-**公开预览** · Obsidian Desktop
-
-把视频学习中的字幕和必要画面证据整理成可编辑、可复习的笔记。仍在完成产品验收。
-
-[预览版本](https://github.com/RSLN-creator/video-margin/releases) · [验收进度](https://github.com/RSLN-creator/video-margin/issues/233)
-
-## 冻结维护 · Maintenance only
-
-以下个人项目已暂停功能开发，保留源码与历史；仅考虑必要的故障、安全、数据风险及兼容性修复。
-
-- [Study-Mate（个人 fork）](https://github.com/RSLN-creator/Study-Mate/blob/main/PROJECT_STATUS.md) · AI 学习搭档，不承诺长期维护。
-- [dsh-focus-island](https://github.com/RSLN-creator/dsh-focus-island/blob/main/PROJECT_STATUS.md) · DSH 计时与状态面板。
-- [dsh-web-bridge](https://github.com/RSLN-creator/dsh-web-bridge/blob/main/PROJECT_STATUS.md) · DSH 网页桥接实验。
+</td>
+</tr>
+</table>
 
 ## 技术与原则 · Approach
 
