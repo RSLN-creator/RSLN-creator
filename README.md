@@ -1,13 +1,5 @@
 # RSLN-creator
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg">
-  <img alt="Capture. Learn. Build. 个人工具、学习与交互。" src="./assets/profile-light.svg" width="800">
-</picture>
-
-做自己日常真正需要的工具，关注媒体整理、视频学习与交互体验。也做过 DSH 扩展、Rust / Tauri 桌面工具和学习效果测量。
-
 *Personal tools · Learning workflows · Thoughtful interfaces*
 
 ## 正在维护 · Selected work
