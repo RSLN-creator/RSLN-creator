@@ -6,24 +6,24 @@
 <tr>
 <td valign="top" width="50%">
 
-<h3>正在维护 · Selected work</h3>
+<h3>正在维护 · Active</h3>
 <p>
 <a href="https://github.com/RSLN-creator/Eagle-media-collector"><strong>Eagle Media Collector</strong></a><br>
 <code>3.7.4</code> · 持续维护<br>
 X 媒体 → Eagle<br>
-<a href="https://github.com/RSLN-creator/Eagle-media-collector/blob/main/docs/CHANGELOG.md">版本记录</a> · <a href="https://github.com/RSLN-creator/Eagle-media-collector/blob/main/docs/open-issues.md">已知限制</a>
+<a href="https://github.com/RSLN-creator/Eagle-media-collector/blob/main/docs/CHANGELOG.md">版本</a> · <a href="https://github.com/RSLN-creator/Eagle-media-collector/blob/main/docs/open-issues.md">限制</a>
 </p>
 <p>
 <a href="https://github.com/RSLN-creator/video-margin"><strong>Video Margin</strong></a><br>
 <code>0.5.0</code> · 公开预览<br>
 视频 → Obsidian 笔记<br>
-<a href="https://github.com/RSLN-creator/video-margin/releases">预览版本</a> · <a href="https://github.com/RSLN-creator/video-margin/issues/233">验收进度</a>
+<a href="https://github.com/RSLN-creator/video-margin/releases">预览</a> · <a href="https://github.com/RSLN-creator/video-margin/issues/233">验收</a>
 </p>
 
 </td>
 <td valign="top" width="50%">
 
-<h3>冻结维护 · Maintenance only</h3>
+<h3>冻结维护 · Frozen</h3>
 <p>
 <a href="https://github.com/RSLN-creator/Study-Mate/blob/main/PROJECT_STATUS.md"><strong>Study-Mate（个人 fork）</strong></a><br>
 AI 学习搭档 · 不长期维护
