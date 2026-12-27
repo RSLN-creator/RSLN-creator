@@ -6,10 +6,17 @@
 
 | 项目 | 说明 |
 |---|---|
-| [dsh-web-bridge](https://github.com/RSLN-creator/dsh-web-bridge) | 把已登录的网页 AI 接成 DSH 的 model provider；浏览器自动化 + 工具调用回传 |
-| [dsh-focus-island](https://github.com/RSLN-creator/dsh-focus-island) | 惜时岛：DSH 右上角灵动岛计时与 CPU / GPU / 内存面板 |
 | [dsh-plugins](https://github.com/RSLN-creator/dsh-plugins) | 自建 DSH 插件合集：code-explainer、Claude Code 风格 preset |
 | [Study-Mate](https://github.com/RSLN-creator/Study-Mate) | AI 学习搭档（上游 fork，按个人学习流程定制） |
+
+## 冻结维护
+
+以下项目已暂停功能开发；保留现有版本，仅处理可复现故障、安全或数据风险、必要的兼容性修复。
+
+| 项目 | 维护说明 |
+|---|---|
+| [dsh-web-bridge](https://github.com/RSLN-creator/dsh-web-bridge) | [维护范围](https://github.com/RSLN-creator/dsh-web-bridge/blob/main/PROJECT_STATUS.md) |
+| [dsh-focus-island](https://github.com/RSLN-creator/dsh-focus-island) | [维护范围](https://github.com/RSLN-creator/dsh-focus-island/blob/main/PROJECT_STATUS.md) |
 
 ## 技术栈
 
