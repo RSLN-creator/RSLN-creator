@@ -2,9 +2,9 @@
 
 *Personal tools · Learning workflows · Thoughtful interfaces*
 
-<table>
+<table width="100%">
 <tr>
-<td valign="top" width="50%">
+<td valign="top" width="800">
 
 <h3>正在维护 · Active</h3>
 <p>
@@ -21,7 +21,7 @@ X 媒体 → Eagle<br>
 </p>
 
 </td>
-<td valign="top" width="50%">
+<td valign="top" width="800">
 
 <h3>冻结维护 · Frozen</h3>
 <p>
