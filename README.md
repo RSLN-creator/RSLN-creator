@@ -9,13 +9,11 @@
 <h3>正在维护 · Active</h3>
 <p>
 <a href="https://github.com/RSLN-creator/Eagle-media-collector"><strong>Eagle Media Collector</strong></a><br>
-<code>3.7.4</code><br>
 X 媒体 → Eagle<br>
 <a href="https://github.com/RSLN-creator/Eagle-media-collector/blob/main/docs/CHANGELOG.md">版本</a> · <a href="https://github.com/RSLN-creator/Eagle-media-collector/blob/main/docs/open-issues.md">限制</a>
 </p>
 <p>
 <a href="https://github.com/RSLN-creator/video-margin"><strong>Video Margin</strong></a><br>
-<code>0.5.0</code><br>
 视频 → Obsidian 笔记<br>
 <a href="https://github.com/RSLN-creator/video-margin/releases">预览</a> · <a href="https://github.com/RSLN-creator/video-margin/issues/233">验收</a>
 </p>
